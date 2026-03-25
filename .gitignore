@@ -1,0 +1,5 @@
+/.claude
+/.spec
+*.exe
+*.exe~
+_tmp_path.go
